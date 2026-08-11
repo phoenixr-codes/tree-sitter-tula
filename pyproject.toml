@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=62.4.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tree-sitter-tula"
+description = "Tula (Turing Language) is an Esoteric Programming Language based on Turing Machine and extended with Set Theory."
+version = "0.1.0"
+keywords = ["incremental", "parsing", "tree-sitter", "tula"]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Compilers",
+  "Topic :: Text Processing :: Linguistic",
+  "Typing :: Typed",
+]
+authors = [{ name = "Jonas da Silva" }]
+requires-python = ">=3.10"
+license.text = "Unlicense"
+readme = "README.md"
+
+[project.urls]
+Homepage = "https://github.com/phoenixr-codes/tree-sitter-tula"
+Funding = ""
+
+[project.optional-dependencies]
+core = ["tree-sitter~=0.24"]
+
+[tool.cibuildwheel]
+build = "cp310-*"
+build-frontend = "build"

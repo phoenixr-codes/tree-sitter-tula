@@ -1,0 +1,42 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "tula",
+      "camelcase": "Tula",
+      "title": "Tula",
+      "scope": "source.tula",
+      "file-types": [
+        "tula"
+      ],
+      "injection-regex": "^tula$",
+      "class-name": "TreeSitterTula",
+      "highlights": "queries/highlights.scm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "Unlicense",
+    "description": "Tula (Turing Language) is an Esoteric Programming Language based on Turing Machine and extended with Set Theory.",
+    "authors": [
+      {
+        "name": "Jonas da Silva",
+        "url": ""
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/phoenixr-codes/tree-sitter-tula",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}

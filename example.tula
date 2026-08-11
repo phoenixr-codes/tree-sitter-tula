@@ -1,0 +1,30 @@
+// Returns the ordinal numeral notation of an integer.
+// https://en.wikipedia.org/wiki/Ordinal_numeral
+// https://github.com/tsoding/tula
+
+// The input.
+trace A { 1 2 4 3 & }
+
+let Digit  { 0 1 2 3 4 5 6 7 8 9 }
+let Suffix { st nd rd th }
+
+// Digits that signify the "th" suffix.
+for d in Digit - { 1 2 3 }
+case Last d d -> th
+
+// Digits that signify a suffix different from "th".
+case Last 1 1 -> st
+case Last 2 2 -> nd
+case Last 3 3 -> rd
+
+// Write the suffix and halt.
+for s in Suffix
+case s & s . Halt
+
+// We do not care about digits apart from the last one. Do not modify the cell
+// and move forward.
+for d in Digit
+case A d d -> A
+
+// Are we at the end of the input? Go back one symbol (the last digit).
+case A & & <- Last

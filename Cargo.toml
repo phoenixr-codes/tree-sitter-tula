@@ -1,0 +1,34 @@
+[package]
+name = "tree-sitter-tula"
+description = "Tula (Turing Language) is an Esoteric Programming Language based on Turing Machine and extended with Set Theory."
+version = "0.1.0"
+authors = ["Jonas da Silva"]
+license = "Unlicense"
+readme = "README.md"
+keywords = ["incremental", "parsing", "tree-sitter", "tula"]
+categories = ["parser-implementations", "parsing", "text-editors"]
+repository = "https://github.com/phoenixr-codes/tree-sitter-tula"
+edition = "2021"
+autoexamples = false
+
+build = "bindings/rust/build.rs"
+include = [
+  "bindings/rust/*",
+  "grammar.js",
+  "queries/*",
+  "src/*",
+  "tree-sitter.json",
+  "/LICENSE",
+]
+
+[lib]
+path = "bindings/rust/lib.rs"
+
+[dependencies]
+tree-sitter-language = "0.1"
+
+[build-dependencies]
+cc = "1.2"
+
+[dev-dependencies]
+tree-sitter = "0.26.8"
