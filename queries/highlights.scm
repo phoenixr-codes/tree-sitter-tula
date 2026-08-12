@@ -8,4 +8,5 @@
 
 (comment) @comment
 (identifier) @constant
+(magical_set) @constant.builtin
 (integer) @number
